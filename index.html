@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Mon Portfolio</title>
         <link rel="stylesheet" href="style2_final.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <header class="header">
@@ -35,6 +36,7 @@
         <section id="Compétences">
             <h2> Compétences</h2>
             <ul> 
+                <li class="developpement">Langage C</li>
                 <li class="reseau">Adressage IP</li>
                 <li class="developpement">CSS3</li>
                 <li class="mixte">Git & Gitlab</li>
@@ -52,23 +54,104 @@
             </p>
         </section>
 
-        <section id ="Formation">
-            <h2> Formation </h2>
-            <ul>
-                <li>BTS SIO (en cours de formation)</li>
-                <li>Baccalauréat général (2026)</li>
-                <li>Baccalauréat espagnol (2026)</li>
-                <li>Diplôme National du Brevet (2023)</li>
-            </ul>
+        <section id="Formation" class="special">
+            <h2>Formation</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="formation-entete">
+                        <div>
+                            <span class="timeline-date">En cours</span>
+                            <h3>BTS SIO</h3>
+                        </div>
+                        <button type="button" class="btn-detail"
+                                aria-expanded="false" aria-controls="detail-bts"
+                                onclick="afficherDetail('detail-bts', this)">Voir le détail</button>
+                    </div>
+                    <div id="detail-bts" class="formation-detail">
+                        <p>Option choisie : SLAM (Solution Logicielle et Applications Métiers)</p>
+                        <p>Réalisé au Lycée Polyvalent Monnet-Mermoz à Aurillac (15000)</p>
+                        <p>Formation orientée vers le développement informatique, la programmation, les bases de données et la conception d'applications.</p>
+                        <p></p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="formation-entete">
+                        <div>
+                            <span class="timeline-date">2026</span>
+                            <h3>Baccalauréat général</h3>
+                        </div>
+                        <button type="button" class="btn-detail"
+                                aria-expanded="false" aria-controls="detail-bac"
+                                onclick="afficherDetail('detail-bac', this)">Voir le détail</button>
+                    </div>
+                    <div id="detail-bac" class="formation-detail">
+                        <p>Spécialités choisies et gardées en terminale: Mathématiques et NSI (Numérique et Sciences de l'Informatique)</p>
+                        <p>Spécialité choisie et gardée seulement en première: AMC (Anglais Monde Contemporain)</p>
+                        <p>Obtenu au lycée général Émile Duclaux à Aurillac.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="formation-entete">
+                        <div>
+                            <span class="timeline-date">2026</span>
+                            <h3>Baccalauréat espagnol (Bachibac)</h3>
+                        </div>
+                        <button type="button" class="btn-detail"
+                                aria-expanded="false" aria-controls="detail-bachibac"
+                                onclick="afficherDetail('detail-bachibac', this)">Voir le détail</button>
+                    </div>
+                    <div id="detail-bachibac" class="formation-detail">
+                        <p>Option suivie pendant les années de lycée.</p>
+                        <p>Diplôme binational franco-espagnol.</p>
+                        <p>Obtenu au lycée général Émile Duclaux à Aurillac.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="formation-entete">
+                        <div>
+                            <span class="timeline-date">2023</span>
+                            <h3>Diplôme National du Brevet</h3>
+                        </div>
+                        <button type="button" class="btn-detail"
+                                aria-expanded="false" aria-controls="detail-brevet"
+                                onclick="afficherDetail('detail-brevet', this)">Voir le détail</button>
+                    </div>
+                    <div id="detail-brevet" class="formation-detail">
+                        <p>Diplôme national obtenu à la fin du collège.</p>
+                        <p>Obtenu au collège La Ponétie à Aurillac.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section id = "Langues">
-            <h2> Langues </h2>
-            <ul>
-                <li>Français</li>
-                <li>Espagnol</li>
-                <li>Anglais</li>
-            </ul>
+        <section id="Langues" class="special">
+            <h2>Langues</h2>
+            <div class="langues-container">
+                <article class="langue-card">
+                    <span class="langue-code">FR</span>
+                    <div>
+                        <h3>Français</h3>
+                        <p>Langue maternelle</p>
+                    </div>
+                </article>
+                <article class="langue-card">
+                    <span class="langue-code">ES</span>
+                    <div>
+                        <h3>Espagnol</h3>
+                        <p>Bon niveau : lu, parlé et écrit</p>
+                    </div>
+                </article>
+                <article class="langue-card">
+                    <span class="langue-code">EN</span>
+                    <div>
+                        <h3>Anglais</h3>
+                        <p>Bon niveau : lu, parlé et écrit</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section id="Projets">
@@ -96,20 +179,120 @@
                         <h3>Création d'un portfolio numérique</h3>
                     </header>
                         <p>Conception d'un portfolio numérique ici présent pour présenter mes compétences et mes projets en HTML et CSS.</p>
-                        <a href="Mon_portfolio.html" class="btn">Voir le projet</a>
+                        <a href="https://lucasdelpuech15.github.io" class="btn">Voir le projet</a>
                  </article>
             </div>
         </section>
 
-        <section id="Expériences">
-            <h2> Expériences </h2>
-            <ul>
-                <li>Période d'aide bénévole en tant que collaborateur polyvalent en Catalogne (2025)</li>
-                <li>Période d'aide bénévole en tant qu'Assistant de cuisine en Catalogne (2025)</li>
-                <li>Stage de Seconde réalisé chez Cash Express (2024)</li>
-                <li>Stage de 3ème au sein de l'école primaire d'Arpajon-Sur-Cère (2022)</li>
-            </ul>
+        <section id="Expériences" class="special">
+            <h2>Expériences</h2>
+            <div class="experiences-container">
+                <article class="experience-card">
+                    <span class="experience-date">2025</span>
+                    <h3>Collaborateur polyvalent</h3>
+                    <p>Période d'aide bénévole en Catalogne.</p>
+                    <button type="button" class="experience-ouvrir" aria-haspopup="dialog">Voir le détail</button>
+
+                    <!-- Détail affiché dans la fenêtre -->
+                    <template class="experience-detail">
+                        <p><strong>Lieu :</strong> Catalogne</p>
+                        <p><strong>Cadre :</strong> Aide bénévole</p>
+                        <p><strong>Durée :</strong> 1 mois (De juillet à août 2025)</p>
+                        <h4>Missions réalisées</h4>
+                        <ul>
+                            <li>Entretien des chevaux (toilletage et préparation) ainsi que de leur box</li>
+                            <li>Accueil et aide à l’équipement des clients pour la montée à cheval</li>
+                        </ul>
+                    </template>
+                </article>
+                <article class="experience-card">
+                    <span class="experience-date">2025</span>
+                    <h3>Assistant de cuisine</h3>
+                    <p>Période d'aide bénévole en Catalogne.</p>
+                    <button type="button" class="experience-ouvrir" aria-haspopup="dialog">Voir le détail</button>
+
+                    <!-- Détail affiché dans la fenêtre -->
+                    <template class="experience-detail">
+                        <p><strong>Lieu :</strong> Catalogne</p>
+                        <p><strong>Cadre :</strong> Aide bénévole</p>
+                        <p><strong>Durée :</strong> 1 mois (De juillet à août 2025)</p>
+                        <h4>Missions réalisées</h4>
+                        <ul>
+                            <li>Préparation de desserts et de cookies</li>
+                            <li>Nettoyage de l’espace de travail et vaiselle</li>
+                        </ul>
+                        <h4>Ce que j'ai appris</h4>
+                            <ul>
+                                <li>Le travail en équipe</li>
+                                <li>La cuisine</li>
+                                <li>Le bon entretien du lieu de travail</li>
+                             </ul>
+                    </template>
+                </article>
+                <article class="experience-card">
+                    <span class="experience-date">2024</span>
+                    <h3>Stage chez Cash Express</h3>
+                    <p>Stage de Seconde.</p>
+                    <button type="button" class="experience-ouvrir" aria-haspopup="dialog">Voir le détail</button>
+
+                    <!-- Détail affiché dans la fenêtre -->
+                    <template class="experience-detail">
+                        <p><strong>Lieu :</strong> Cash Express</p>
+                        <p><strong>Cadre :</strong> Stage de Seconde</p>
+                        <p><strong>Durée :</strong> 2 semaines (Juin 2024)</p>
+                        <h4>Missions réalisées</h4>
+                        <ul>
+                            <li>Accueil, conseil et encaissement de la clientèle</li>
+                            <li>Mise en rayon des nouveaux produits</li>
+                            <li>Réception et remise de colis</li>
+                            <li>Mise en ligne d'annonces de produits destinés à la vente</li>
+                        </ul>
+                        <h4>Ce que j'ai appris</h4>
+                        <ul>
+                            <li>Le travail en équipe</li>
+                            <li>Le contact avec la clientèle</li>
+                            <li>La gestion de stock</li>
+                        </ul>
+                    </template>
+                </article>
+                <article class="experience-card">
+                    <span class="experience-date">2022</span>
+                    <h3>Stage en école primaire</h3>
+                    <p>École primaire d'Arpajon-sur-Cère · Stage de 3ème.</p>
+                    <button type="button" class="experience-ouvrir" aria-haspopup="dialog">Voir le détail</button>
+
+                    <!-- Détail affiché dans la fenêtre -->
+                    <template class="experience-detail">
+                        <p><strong>Lieu :</strong> École primaire d'Arpajon-sur-Cère</p>
+                        <p><strong>Cadre :</strong> Stage de 3ème</p>
+                        <p><strong>Durée :</strong> 1 semaines (Décembre 2022)</p>
+                        <h4>Missions réalisées</h4>
+                        <ul>
+                            <li>Aide des élèves dans les 3 classes de CP de l'école</li>
+                            <li>Surveillant de récréation</li>
+                        </ul>
+                        <h4>Ce que j'ai appris</h4>
+                        <ul>
+                            <li>Le contact avec les enfants</li>
+                            <li>La patience</li>
+                            <li>L'écoute des problèmes</li>
+                        </ul>
+                    </template>
+                </article>
+            </div>
         </section>
+
+         <!-- Fenêtre de détail des expériences -->
+        <dialog id="fenetre-experience" class="fenetre" aria-labelledby="fenetre-titre">
+            <div class="fenetre-entete">
+                <div>
+                    <span id="fenetre-date" class="experience-date"></span>
+                    <h3 id="fenetre-titre"></h3>
+                </div>
+                <button type="button" id="fenetre-fermer" class="fenetre-fermer" aria-label="Fermer">&times;</button>
+            </div>
+            <div id="fenetre-texte" class="fenetre-texte"></div>
+        </dialog>
 
         <section id="Centres_d_intérêt">
             <h2> Centres d'intérêt </h2>
