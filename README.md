@@ -20,7 +20,7 @@ Création de mon portfolio pour présenter mon parcours, mes compétences et mes
 - Responsive design
 - Animations et personnalisation CSS
 
-[text](https://lucasdelpuech15.github.io/)
+[Mon Portfolio](https://lucasdelpuech15.github.io/)
 
 🐍 Projets Python
 
