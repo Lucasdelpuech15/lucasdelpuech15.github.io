@@ -39,6 +39,13 @@ body {
 /* ================================
    En-tête et titres
    ================================ */
+header {
+  position: fixed;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  top: 0;
+  left: 0;
+  width: 100%;
+}
 
 h1 {
   display: flex;
