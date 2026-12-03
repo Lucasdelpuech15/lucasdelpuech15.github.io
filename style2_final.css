@@ -149,6 +149,20 @@ li:hover {
   --couleur-fond: #4c1d95;
 }
 
+.btn-download {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 22px;
+  color: #082f49;
+  background: var(--accent);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
 li.reseau,
 li.developpement,
 li.mixte {
