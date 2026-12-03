@@ -132,19 +132,18 @@ li:hover {
   transform: translateY(-2px);
 }
 
-/* Une couleur par catégorie */
 .reseau {
-  --couleur: #38bdf8;          /* bleu */
+  --couleur: #38bdf8;   
   --couleur-fond: #0c4a6e;
 }
 
 .developpement {
-  --couleur: #4ade80;          /* vert */
+  --couleur: #4ade80;      
   --couleur-fond: #14532d;
 }
 
 .mixte {
-  --couleur: #a78bfa;          /* violet */
+  --couleur: #a78bfa;         
   --couleur-fond: #4c1d95;
 }
 
