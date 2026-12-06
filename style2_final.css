@@ -104,6 +104,10 @@ img {
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
 }
 
+.CC{
+  float: right;
+  margin-left: 16px;
+} 
 /* ================================
    Listes / compétences
    ================================ */
